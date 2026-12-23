@@ -5,7 +5,7 @@ I'm Sammy, a kid who likes coding.
 I code in many languages, but lately have been doing a lot in rust, as well as svelte.
 I also make docs and specs for my various CPU designs.
 
-My website is (sammy.pallas.us)[https://sammy.pallas.us], which I have been developing (not that much though).
+My website is [sammy.pallas.us](https://sammy.pallas.us), which I have been developing (not that much though).
 
 Anyways, I do many projects and *sometimes* finish them, but either way, they're here!
 
